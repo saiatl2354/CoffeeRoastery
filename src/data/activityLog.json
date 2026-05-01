@@ -1,0 +1,16 @@
+[
+  { "id": "LOG-0088", "timestamp": "2024-01-22T14:32:11Z", "user": "Carmen Delgado", "action": "order_status_update", "entity": "ORD-2024-0142", "detail": "Status changed from 'pending' to 'roasting'", "category": "orders" },
+  { "id": "LOG-0087", "timestamp": "2024-01-22T13:15:44Z", "user": "System", "action": "low_stock_alert", "entity": "INV-006", "detail": "Yemen Mocha Mattari fell below reorder threshold (22kg remaining, threshold: 30kg)", "category": "alerts" },
+  { "id": "LOG-0086", "timestamp": "2024-01-22T11:08:29Z", "user": "David Kim", "action": "roast_completed", "entity": "ROAST-2024-0042", "detail": "Ethiopia Yirgacheffe batch completed. Actual yield: 15.4kg (expected 15.1kg)", "category": "production" },
+  { "id": "LOG-0085", "timestamp": "2024-01-22T10:02:55Z", "user": "Admin", "action": "customer_created", "entity": "CUST-008", "detail": "New customer added: Cascade Roasters Co-op", "category": "customers" },
+  { "id": "LOG-0084", "timestamp": "2024-01-21T16:45:03Z", "user": "Carmen Delgado", "action": "order_created", "entity": "ORD-2024-0141", "detail": "New wholesale order created for Meridian Hotel Group — $690.00", "category": "orders" },
+  { "id": "LOG-0083", "timestamp": "2024-01-21T15:20:18Z", "user": "Admin", "action": "inventory_updated", "entity": "INV-005", "detail": "Brazil Cerrado green stock adjusted: 490kg → 520kg (shipment received)", "category": "inventory" },
+  { "id": "LOG-0082", "timestamp": "2024-01-21T09:30:00Z", "user": "Amara Osei", "action": "roast_scheduled", "entity": "ROAST-2024-0046", "detail": "Brazil Cerrado batch scheduled for Jan 24 at 13:00", "category": "production" },
+  { "id": "LOG-0081", "timestamp": "2024-01-20T14:10:44Z", "user": "David Kim", "action": "roast_completed", "entity": "ROAST-2024-0044", "detail": "Costa Rica Tarrazú batch completed. Actual yield: 8.3kg", "category": "production" },
+  { "id": "LOG-0080", "timestamp": "2024-01-20T11:55:21Z", "user": "Admin", "action": "order_status_update", "entity": "ORD-2024-0139", "detail": "Status changed from 'ready' to 'delivered'", "category": "orders" },
+  { "id": "LOG-0079", "timestamp": "2024-01-19T16:02:38Z", "user": "Carmen Delgado", "action": "order_created", "entity": "ORD-2024-0138", "detail": "New direct order created for Lucia Fernandez — $54.50", "category": "orders" },
+  { "id": "LOG-0078", "timestamp": "2024-01-19T10:44:00Z", "user": "System", "action": "low_stock_alert", "entity": "INV-003", "detail": "Guatemala Antigua fell below reorder threshold (38kg remaining, threshold: 80kg)", "category": "alerts" },
+  { "id": "LOG-0077", "timestamp": "2024-01-18T15:30:12Z", "user": "Admin", "action": "inventory_updated", "entity": "INV-008", "detail": "Sumatra Mandheling marked out-of-stock. Last roast: Dec 28.", "category": "inventory" },
+  { "id": "LOG-0076", "timestamp": "2024-01-18T09:15:07Z", "user": "David Kim", "action": "roast_scheduled", "entity": "ROAST-2024-0048", "detail": "Ethiopia Yirgacheffe batch scheduled for Jan 24 at 08:00 for ORD-2024-0142", "category": "production" },
+  { "id": "LOG-0075", "timestamp": "2024-01-17T14:00:00Z", "user": "Admin", "action": "customer_updated", "entity": "CUST-006", "detail": "Solstice Coffee Bar credit limit increased: $5000 → $8000", "category": "customers" }
+]

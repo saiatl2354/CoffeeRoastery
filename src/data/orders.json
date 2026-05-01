@@ -1,0 +1,144 @@
+[
+  {
+    "id": "ORD-2024-0142",
+    "customer_id": "CUST-001",
+    "customer_name": "Starbucks",
+    "date_placed": "2024-01-22",
+    "date_required": "2024-01-26",
+    "status": "roasting",
+    "channel": "wholesale",
+    "items": [
+      { "inventory_id": "INV-001", "name": "Ethiopia Yirgacheffe", "qty_kg": 10, "price_per_kg": 28.00 },
+      { "inventory_id": "INV-004", "name": "Kenya AA Kirinyaga", "qty_kg": 5, "price_per_kg": 32.00 }
+    ],
+    "subtotal": 440.00,
+    "shipping": 0,
+    "total": 440.00,
+    "notes": "Grind setting: whole bean. Please include COO cards.",
+    "paid": true
+  },
+  {
+    "id": "ORD-2024-0141",
+    "customer_id": "CUST-002",
+    "customer_name": "Peet's Coffee",
+    "date_placed": "2024-01-21",
+    "date_required": "2024-01-25",
+    "status": "ready",
+    "channel": "wholesale",
+    "items": [
+      { "inventory_id": "INV-005", "name": "Brazil Cerrado", "qty_kg": 25, "price_per_kg": 18.00 },
+      { "inventory_id": "INV-002", "name": "Colombia Huila", "qty_kg": 10, "price_per_kg": 24.00 }
+    ],
+    "subtotal": 690.00,
+    "shipping": 0,
+    "total": 690.00,
+    "notes": "Monthly standing order. Deliver to loading dock.",
+    "paid": false
+  },
+  {
+    "id": "ORD-2024-0140",
+    "customer_id": "CUST-003",
+    "customer_name": "James Whitfield",
+    "date_placed": "2024-01-21",
+    "date_required": "2024-01-28",
+    "status": "shipped",
+    "channel": "direct",
+    "items": [
+      { "inventory_id": "INV-006", "name": "Yemen Mocha Mattari", "qty_kg": 0.5, "price_per_kg": 68.00 },
+      { "inventory_id": "INV-001", "name": "Ethiopia Yirgacheffe", "qty_kg": 1, "price_per_kg": 28.00 }
+    ],
+    "subtotal": 62.00,
+    "shipping": 8.50,
+    "total": 70.50,
+    "notes": "",
+    "paid": true
+  },
+  {
+    "id": "ORD-2024-0139",
+    "customer_id": "CUST-004",
+    "customer_name": "Blue Bottle Coffee",
+    "date_placed": "2024-01-20",
+    "date_required": "2024-01-24",
+    "status": "delivered",
+    "channel": "wholesale",
+    "items": [
+      { "inventory_id": "INV-007", "name": "Costa Rica Tarrazú", "qty_kg": 8, "price_per_kg": 26.00 },
+      { "inventory_id": "INV-005", "name": "Brazil Cerrado", "qty_kg": 12, "price_per_kg": 18.00 }
+    ],
+    "subtotal": 424.00,
+    "shipping": 0,
+    "total": 424.00,
+    "notes": "Coarse grind for batch brew.",
+    "paid": true
+  },
+  {
+    "id": "ORD-2024-0138",
+    "customer_id": "CUST-005",
+    "customer_name": "Lucia Fernandez",
+    "date_placed": "2024-01-19",
+    "date_required": "2024-01-27",
+    "status": "pending",
+    "channel": "direct",
+    "items": [
+      { "inventory_id": "INV-003", "name": "Guatemala Antigua", "qty_kg": 1, "price_per_kg": 22.00 },
+      { "inventory_id": "INV-002", "name": "Colombia Huila", "qty_kg": 1, "price_per_kg": 24.00 }
+    ],
+    "subtotal": 46.00,
+    "shipping": 8.50,
+    "total": 54.50,
+    "notes": "Gift wrap requested.",
+    "paid": false
+  },
+  {
+    "id": "ORD-2024-0137",
+    "customer_id": "CUST-006",
+    "customer_name": "Intelligentsia Coffee",
+    "date_placed": "2024-01-18",
+    "date_required": "2024-01-22",
+    "status": "delivered",
+    "channel": "wholesale",
+    "items": [
+      { "inventory_id": "INV-004", "name": "Kenya AA Kirinyaga", "qty_kg": 15, "price_per_kg": 32.00 }
+    ],
+    "subtotal": 480.00,
+    "shipping": 0,
+    "total": 480.00,
+    "notes": "",
+    "paid": true
+  },
+  {
+    "id": "ORD-2024-0136",
+    "customer_id": "CUST-007",
+    "customer_name": "Marcus Albright",
+    "date_placed": "2024-01-17",
+    "date_required": "2024-01-24",
+    "status": "delivered",
+    "channel": "direct",
+    "items": [
+      { "inventory_id": "INV-001", "name": "Ethiopia Yirgacheffe", "qty_kg": 2, "price_per_kg": 28.00 }
+    ],
+    "subtotal": 56.00,
+    "shipping": 8.50,
+    "total": 64.50,
+    "notes": "Subscription order #4",
+    "paid": true
+  },
+  {
+    "id": "ORD-2024-0135",
+    "customer_id": "CUST-001",
+    "customer_name": "Starbucks",
+    "date_placed": "2024-01-08",
+    "date_required": "2024-01-12",
+    "status": "delivered",
+    "channel": "wholesale",
+    "items": [
+      { "inventory_id": "INV-002", "name": "Colombia Huila", "qty_kg": 10, "price_per_kg": 24.00 },
+      { "inventory_id": "INV-005", "name": "Brazil Cerrado", "qty_kg": 15, "price_per_kg": 18.00 }
+    ],
+    "subtotal": 510.00,
+    "shipping": 0,
+    "total": 510.00,
+    "notes": "",
+    "paid": true
+  }
+]
